@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D0F14"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DMC5SE"
+        android:textColor="#E53935"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="14dp"
+        android:text="Headless ARM64EC + FEXCore Engine Shell (Phase 1)"
+        android:textColor="#9AA4B2"
+        android:textSize="12sp" />
+
+    <Button
+        android:id="@+id/btnGrantPermission"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="#263238"
+        android:text="Grant All Files Access"
+        android:textColor="#FFFFFF" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DMC 5 Game Folder Path"
+        android:textColor="#CFD8DC"
+        android:textSize="13sp" />
+
+    <EditText
+        android:id="@+id/etGamePath"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:background="#181C24"
+        android:hint="/storage/emulated/0/Games/DMC5"
+        android:inputType="textUri"
+        android:padding="10dp"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#607D8B"
+        android:textSize="13sp" />
+
+    <Button
+        android:id="@+id/btnVerifyGame"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="#1E88E5"
+        android:text="Verify DMC 5 Folder"
+        android:textColor="#FFFFFF" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Graphics &amp; DX11 Auto-Preset"
+        android:textColor="#CFD8DC"
+        android:textSize="13sp" />
+
+    <RadioGroup
+        android:id="@+id/rgPresets"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp">
+
+        <RadioButton
+            android:id="@+id/rbPerformance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="720p Performance (Max FPS)"
+            android:textColor="#ECEFF1" />
+
+        <RadioButton
+            android:id="@+id/rbBalanced"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="900p Balanced (8 Elite Sweet Spot)"
+            android:textColor="#ECEFF1" />
+
+        <RadioButton
+            android:id="@+id/rbQuality"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1080p Quality"
+            android:textColor="#ECEFF1" />
+    </RadioGroup>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnPatchConfig"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="#D32F2F"
+            android:text="Patch DX11 INI"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnCheckEngine"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="#2E7D32"
+            android:text="Test Native JNI"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:text="Engine Console Log"
+        android:textColor="#9AA4B2"
+        android:textSize="12sp" />
+
+    <ScrollView
+        android:id="@+id/scrollConsole"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#080A0D"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/tvLogConsole"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:textColor="#80CBC4"
+            android:textSize="11sp" />
+    </ScrollView>
+
+</LinearLayout>
